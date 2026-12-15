@@ -1,0 +1,70 @@
+// Preencha com o número comercial em formato internacional, apenas dígitos.
+export const villa = {
+  nome: "Villa Serena",
+  whatsapp: "",
+  suites: [
+    {
+      id: "jardim",
+      nome: "Suíte Jardim",
+      imagem: "suite-jardim.webp",
+      alt: "Suíte com cama de casal, roupa de cama em linho e vista para o jardim",
+      resumo: "Luz da manhã, linho fresco e o jardim à janela.",
+      descricao: "Um refúgio para dois com cama queen, decoração em madeira e uma janela que traz o jardim para dentro.",
+      capacidade: 2,
+      cama: "Cama queen",
+      comodidades: ["Vista para o jardim", "Cama queen", "Climatização", "Wi-Fi", "Banheiro privativo"],
+    },
+    {
+      id: "horizonte",
+      nome: "Suíte Horizonte",
+      imagem: "suite-horizonte.webp",
+      alt: "Suíte com cama ampla, poltrona e portas de vidro voltadas para as montanhas",
+      resumo: "Uma varanda para ver a luz mudar sobre a serra.",
+      descricao: "Abra as portas da varanda, faça um café e acompanhe a manhã na serra. A cama king e as poltronas convidam a ficar mais um pouco.",
+      capacidade: 2,
+      cama: "Cama king",
+      comodidades: ["Varanda privativa", "Vista para as montanhas", "Cama king", "Climatização", "Wi-Fi", "Banheiro privativo"],
+    },
+    {
+      id: "araucaria",
+      nome: "Suíte Araucária",
+      imagem: "suite-araucaria.webp",
+      alt: "Suíte familiar com camas separadas, painéis de madeira clara e luz natural",
+      resumo: "Espaço para reunir a família, descansar e brincar.",
+      descricao: "Uma suíte ampla para até quatro hóspedes, com cama queen, cama auxiliar e espaço para acomodar toda a família.",
+      capacidade: 4,
+      cama: "Queen e auxiliar",
+      comodidades: ["Cama queen e cama auxiliar dupla", "Berço sob consulta", "Climatização", "Wi-Fi", "Banheiro privativo"],
+    },
+  ],
+  galeria: [
+    { imagem: "hero.webp", nome: "A Villa ao entardecer", alt: "Pousada de madeira e vidro ao lado da piscina, ao entardecer", largura: 1672, altura: 941 },
+    { imagem: "cafe.webp", nome: "Café da manhã artesanal", alt: "Café coado, frutas e pão de queijo sobre mesa de madeira", largura: 720, altura: 720 },
+    { imagem: "piscina.webp", nome: "Piscina entre as árvores", alt: "Piscina de pedra cercada de samambaias e árvores altas", largura: 720, altura: 720 },
+    { imagem: "villa.webp", nome: "Jardins da Villa", alt: "Caminho de pedra em um jardim com samambaias ao lado da pousada", largura: 1200, altura: 900 },
+    { imagem: "suite-horizonte.webp", nome: "Suíte Horizonte", alt: "Cama king e varanda envidraçada voltadas para as montanhas", largura: 720, altura: 720 },
+    { imagem: "serra.webp", nome: "Amanhecer na Mantiqueira", alt: "Ilustração fotográfica de montanhas cobertas de névoa ao amanhecer", largura: 720, altura: 720 },
+  ],
+  roteiros: [
+    {
+      nome: "Pico Agudo",
+      descricao: "Mirante com vista ampla para as montanhas. Vale guardar um fim de tarde para ver a luz mudar no horizonte.",
+      link: "https://www.google.com/maps/search/?api=1&query=Pico+Agudo+Santo+Ant%C3%B4nio+do+Pinhal",
+    },
+    {
+      nome: "Jardim dos Pinhais",
+      descricao: "Um passeio por jardins temáticos, com caminhos cercados de verde e paradas para observar a paisagem.",
+      link: "https://www.google.com/maps/search/?api=1&query=Jardim+dos+Pinhais+Ecco+Parque+Santo+Ant%C3%B4nio+do+Pinhal",
+    },
+    {
+      nome: "Cachoeira do Lageado",
+      descricao: "Uma queda d’água cercada de mata, no bairro do Lageado. Uma pausa fresca para um dia ao ar livre.",
+      link: "https://www.google.com/maps/search/?api=1&query=Cachoeira+do+Lageado+Santo+Ant%C3%B4nio+do+Pinhal",
+    },
+  ],
+  depoimentos: [
+    { texto: "A gente veio para passar dois dias e voltou com a sensação de ter tido uma semana inteira de descanso.", nome: "Marina e Rafael", viagem: "Estadia a dois" },
+    { texto: "As crianças queriam voltar para a piscina. Nós queríamos só mais uma xícara de café no jardim.", nome: "Clara e família", viagem: "Fim de semana em família" },
+    { texto: "Abri a varanda cedo e fiquei vendo a névoa sair da montanha. Foi a minha parte favorita da viagem.", nome: "Beatriz", viagem: "Viagem de descanso" },
+  ],
+};
